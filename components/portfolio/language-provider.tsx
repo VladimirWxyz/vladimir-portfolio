@@ -10,6 +10,7 @@ import {
 import { english } from '@/data/translations';
 import { profile, projects } from '@/data/portfolio';
 import { englishProjects } from '@/data/projects-en';
+import { seo } from '@/data/seo';
 
 type Language = 'es' | 'en';
 const LanguageContext = createContext<{
@@ -50,15 +51,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = language;
-    document.title = 'Vladimir Williams — Frontend Developer';
+    document.title = seo[language].title;
     document
       .querySelector('meta[name="description"]')
-      ?.setAttribute(
-        'content',
-        language === 'en'
-          ? 'Interfaces with personality, built with React, TypeScript, JavaScript, HTML, and CSS. Vladimir Williams’s portfolio.'
-          : 'Interfaces con personalidad, construidas con React, TypeScript, JavaScript, HTML y CSS. El portafolio de Vladimir Williams.',
-      );
+      ?.setAttribute('content', seo[language].description);
   }, [language]);
 
   function setLanguage(next: Language) {

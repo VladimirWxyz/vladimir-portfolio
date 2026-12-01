@@ -11,19 +11,23 @@ export interface Profile {
   readonly email: string | null;
   readonly github: ExternalUrl | null;
   readonly linkedin: ExternalUrl | null;
+  readonly instagram: ExternalUrl | null;
+  readonly tiktok: ExternalUrl | null;
   readonly whatsapp: ExternalUrl | null;
 }
 export const profile: Profile = {
   name: 'Vladimir Williams',
   role: 'Frontend Developer',
   intro:
-    'Si necesitas una aplicación fácil e interactiva para tu negocio, puedo ayudarte a construirla. ¡Visualiza mis proyectos!',
+    'Desarrollo páginas web y aplicaciones para negocios con React y TypeScript. Conoce mis proyectos y conversemos sobre lo que necesitas para el tuyo.',
   about:
     'Me gusta fabricar experiencias digitales agradables, como también cuido que el código sea legible, navegable y mantenible.',
   avatarUrl: asset('/images/vladimir-williams-avatar.webp'),
   email: 'vladimirwilliams.xyz@gmail.com',
   github: 'https://github.com/VladimirWxyz',
   linkedin: 'https://www.linkedin.com/in/vladimir-williams-dev/',
+  instagram: 'https://www.instagram.com/vladimirwdev/',
+  tiktok: null,
   whatsapp: 'https://wa.me/584129159744',
 };
 export const technologies = [

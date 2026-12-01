@@ -10,7 +10,7 @@ test('translates page and gallery content and remembers the language', async ({
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   await expect(page).toHaveURL(/\?lang=en/);
   await expect(page.getByRole('heading', { level: 1 })).toContainText(
-    'Welcome to',
+    'Web development',
   );
   await expect(
     page.getByRole('link', { name: 'Projects', exact: true }),
@@ -52,7 +52,7 @@ test('translates page and gallery content and remembers the language', async ({
   await page.getByRole('button', { name: 'Español', exact: true }).click();
   await expect(page.locator('html')).toHaveAttribute('lang', 'es');
   await expect(page.getByRole('heading', { level: 1 })).toContainText(
-    'Bienvenido a',
+    'Desarrollo web',
   );
   await expect(page.locator('.carousel-counter')).toContainText('Pizzas House');
   expect(errors).toEqual([]);
@@ -71,7 +71,7 @@ test('English share links override a saved preference and fit a small phone', as
     page.getByRole('button', { name: 'English', exact: true }),
   ).toHaveAttribute('aria-pressed', 'true');
   await expect(page.getByRole('heading', { level: 1 })).toContainText(
-    'My portfolio.',
+    'for your business.',
   );
   const width = await page.evaluate(() => ({
     viewport: innerWidth,

@@ -10,6 +10,10 @@ export const english: Record<string, string> = {
   'Hola!': 'Hello!',
   'Bienvenido a': 'Welcome to',
   'Mi portafolio.': 'My portfolio.',
+  'Desarrollo web': 'Web development',
+  'para tu negocio.': 'for your business.',
+  'Desarrollo páginas web y aplicaciones para negocios con React y TypeScript. Conoce mis proyectos y conversemos sobre lo que necesitas para el tuyo.':
+    'I build websites and applications for businesses with React and TypeScript. Explore my projects and let’s talk about what your business needs.',
   Soy: 'I’m',
   'Ver proyectos': 'View projects',
   Conóceme: 'Get to know me',

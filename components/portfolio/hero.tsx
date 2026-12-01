@@ -18,11 +18,11 @@ export function Hero() {
             {profile.role}
           </p>
           <h1 id="hero-title">
-            {t('Hola!')}
+            {profile.name}
             <br />
-            {t('Bienvenido a')}
+            {t('Desarrollo web')}
             <br />
-            <span className="gradient-text">{t('Mi portafolio.')}</span>
+            <span className="gradient-text">{t('para tu negocio.')}</span>
           </h1>
           <p className="hero-copy">
             {t('Soy')} {profile.name}. {profile.intro}

@@ -59,6 +59,16 @@ export function SiteFooter() {
             <ArrowUpRight size={14} aria-hidden="true" />
           </a>
         )}
+        {profile.instagram && (
+          <a href={profile.instagram} target="_blank" rel="noopener noreferrer">
+            Instagram
+          </a>
+        )}
+        {profile.tiktok && (
+          <a href={profile.tiktok} target="_blank" rel="noopener noreferrer">
+            TikTok
+          </a>
+        )}
         <a href="#inicio" className="actions">
           {t('Volver arriba')} <ArrowUp size={14} aria-hidden="true" />
         </a>

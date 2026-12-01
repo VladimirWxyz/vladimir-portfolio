@@ -1,12 +1,38 @@
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import { LanguageProvider } from '@/components/portfolio/language-provider';
+import { profile } from '@/data/portfolio';
+import { seo, siteUrl } from '@/data/seo';
 
 export const metadata: Metadata = {
-  applicationName: 'Portafolio de Vladimir Williams',
-  title: 'Vladimir Williams — Frontend Developer',
-  description:
-    'Interfaces con personalidad, construidas con React, TypeScript, JavaScript, HTML y CSS. El portafolio de Vladimir Williams.',
+  metadataBase: new URL(siteUrl),
+  applicationName: 'Vladimir W Dev',
+  title: seo.es.title,
+  description: seo.es.description,
+  alternates: { canonical: `${siteUrl}/` },
+  robots: { index: true, follow: true },
+  openGraph: {
+    type: 'website',
+    url: `${siteUrl}/`,
+    siteName: 'Vladimir W Dev',
+    locale: 'es_VE',
+    title: seo.es.title,
+    description: seo.es.description,
+    images: [
+      {
+        url: '/images/vladimir-williams-avatar.webp',
+        width: 1000,
+        height: 1000,
+        alt: 'Vladimir Williams — Vladimir W Dev',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary',
+    title: seo.es.title,
+    description: seo.es.description,
+    images: ['/images/vladimir-williams-avatar.webp'],
+  },
   icons: {
     icon: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/favicon.svg`,
   },
@@ -25,6 +51,40 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@graph': [
+                {
+                  '@type': 'Person',
+                  '@id': `${siteUrl}/#person`,
+                  name: profile.name,
+                  alternateName: 'Vladimir W Dev',
+                  url: `${siteUrl}/`,
+                  image: `${siteUrl}/images/vladimir-williams-avatar.webp`,
+                  jobTitle: 'Desarrollador frontend',
+                  sameAs: [
+                    profile.github,
+                    profile.linkedin,
+                    profile.instagram,
+                    profile.tiktok,
+                  ].filter(Boolean),
+                },
+                {
+                  '@type': 'WebSite',
+                  '@id': `${siteUrl}/#website`,
+                  url: `${siteUrl}/`,
+                  name: 'Vladimir W Dev',
+                  alternateName: 'Portafolio de Vladimir Williams',
+                  inLanguage: 'es',
+                  author: { '@id': `${siteUrl}/#person` },
+                },
+              ],
+            }).replace(/</g, '\\u003c'),
+          }}
+        />
         <LanguageProvider>{children}</LanguageProvider>
       </body>
     </html>
