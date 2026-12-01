@@ -9,6 +9,8 @@
   "scripts": {
     "dev": "vinext dev",
     "build": "vinext build",
+    "build:static": "STATIC_EXPORT=true NEXT_PUBLIC_BASE_PATH='' vinext build",
+    "deploy": "wrangler deploy --config wrangler.static.jsonc",
     "start": "wrangler dev --config dist/server/wrangler.json",
     "lint": "oxlint .",
     "typecheck": "tsc --noEmit",

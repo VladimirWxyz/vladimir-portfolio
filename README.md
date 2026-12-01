@@ -11,7 +11,19 @@ npm install
 npm run dev
 ```
 
-Abre la dirección que indique el servidor, normalmente `http://localhost:3000`. El proyecto usa Vinext sobre Vite (React con convenciones de rutas de Next.js), siguiendo el scaffold de Sites. No se ha publicado ni conectado a servicios externos.
+Abre la dirección que indique el servidor, normalmente `http://localhost:3000`. El proyecto usa Vinext sobre Vite (React con convenciones de rutas de Next.js), siguiendo el scaffold de Sites.
+
+## Publicación en Cloudflare
+
+El portafolio se aloja en Cloudflare Workers con archivos estáticos, en `https://vladimirwdev.com`. `www.vladimirwdev.com` redirige al dominio principal y las solicitudes HTTP redirigen a HTTPS.
+
+Con una sesión de Wrangler autorizada en la cuenta de Cloudflare, publica con:
+
+```sh
+npm run deploy
+```
+
+`wrangler.static.jsonc` ejecuta `npm run build:static`, publica `dist/client` y conecta ambos dominios al Worker `vladimir-portfolio`. El código de `cloudflare/worker.ts` gestiona las redirecciones y sirve los archivos desde Cloudflare. GitHub conserva el repositorio y las comprobaciones de CI.
 
 ```sh
 npm run format:check

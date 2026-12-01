@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vladimir-portfolio",
+  "account_id": "983d2717bb30020375f0ffb8895860ef",
+  "main": "cloudflare/worker.ts",
+  "compatibility_date": "2026-11-30",
+  "workers_dev": true,
+  "build": {
+    "command": "npm run build:static",
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+  },
+  "routes": [
+    { "pattern": "vladimirwdev.com", "custom_domain": true },
+    { "pattern": "www.vladimirwdev.com", "custom_domain": true },
+  ],
+}
