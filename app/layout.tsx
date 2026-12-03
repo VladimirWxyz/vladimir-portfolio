@@ -64,7 +64,25 @@ export default function RootLayout({
                   alternateName: 'Vladimir W Dev',
                   url: `${siteUrl}/`,
                   image: `${siteUrl}/images/vladimir-williams-avatar.webp`,
-                  jobTitle: 'Desarrollador frontend',
+                  jobTitle: profile.role,
+                  description:
+                    'Desarrollador de software residente en Puerto Ordaz, Venezuela, con atención 100% remota.',
+                  homeLocation: {
+                    '@type': 'Place',
+                    name: 'Puerto Ordaz, Ciudad Guayana, Venezuela',
+                    address: {
+                      '@type': 'PostalAddress',
+                      addressLocality: 'Puerto Ordaz',
+                      addressRegion: 'Bolívar',
+                      addressCountry: 'VE',
+                    },
+                  },
+                  knowsAbout: [
+                    'Desarrollo de software',
+                    'Desarrollo web',
+                    'React',
+                    'TypeScript',
+                  ],
                   sameAs: [
                     profile.github,
                     profile.linkedin,

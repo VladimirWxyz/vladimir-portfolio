@@ -1109,6 +1109,21 @@
   transform: rotate(165deg);
   border-radius: 50%;
 }
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+}
+.services-grid .approach-item > svg {
+  flex-shrink: 0;
+}
+.services-grid .approach-item h3 {
+  font-size: 1.125rem;
+}
+.services-grid .approach-item p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;

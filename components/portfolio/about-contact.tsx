@@ -34,6 +34,11 @@ export function About() {
     >
       <div className="about-grid">
         <div className="about-copy">
+          <p>
+            {t(
+              'Soy Vladimir Williams, también conocido como Vladimir W Dev. Resido en Puerto Ordaz, Venezuela, y atiendo cada proyecto de forma remota, desde la primera conversación hasta la entrega.',
+            )}
+          </p>
           <p>{profile.about}</p>
           <p>
             {t(

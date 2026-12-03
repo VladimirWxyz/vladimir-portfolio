@@ -1,5 +1,24 @@
 // Spanish remains the default language; project and brand names stay unchanged.
 export const english: Record<string, string> = {
+  'Desarrollador de software': 'Software Developer',
+  'Desarrollo páginas web y aplicaciones a medida desde Puerto Ordaz, Ciudad Guayana. Trabajo 100% remoto para ayudarte a llevar tu negocio a internet y simplificar sus procesos.':
+    'I build websites and custom applications from Puerto Ordaz, Ciudad Guayana. I work fully remotely to help you bring your business online and simplify its processes.',
+  'Soy Vladimir Williams, también conocido como Vladimir W Dev. Resido en Puerto Ordaz, Venezuela, y atiendo cada proyecto de forma remota, desde la primera conversación hasta la entrega.':
+    'I’m Vladimir Williams, also known as Vladimir W Dev. I’m based in Puerto Ordaz, Venezuela, and work on every project remotely, from our first conversation to delivery.',
+  Servicios: 'Services',
+  'Desarrollo de software en Puerto Ordaz':
+    'Software development in Puerto Ordaz',
+  'Atención 100% remota para negocios de Puerto Ordaz, Ciudad Guayana y otras ciudades. Cuéntame qué necesitas y definimos el alcance, las etapas y la entrega de tu proyecto.':
+    'Fully remote service for businesses in Puerto Ordaz, Ciudad Guayana, and other cities. Tell me what you need so we can define your project’s scope, stages, and delivery.',
+  'Páginas web para negocios': 'Business websites',
+  'Sitios que presentan tus servicios, muestran tu trabajo y facilitan el contacto desde el teléfono o la computadora.':
+    'Websites that introduce your services, showcase your work, and make it easy to get in touch from a phone or computer.',
+  'Aplicaciones web a medida': 'Custom web applications',
+  'Interfaces y herramientas para organizar pedidos, catálogos y operaciones, construidas según los procesos de tu negocio.':
+    'Interfaces and tools for managing orders, catalogs, and operations, built around your business processes.',
+  'Catálogos y pedidos online': 'Online catalogs and ordering',
+  'Experiencias para explorar productos, elegir opciones y enviar pedidos, como el proyecto de Pizzas House que puedes ver en mi portafolio.':
+    'Experiences for exploring products, choosing options, and placing orders, like the Pizzas House project in my portfolio.',
   'Saltar al contenido': 'Skip to content',
   inicio: 'home',
   'Navegación principal': 'Main navigation',

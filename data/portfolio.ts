@@ -17,9 +17,9 @@ export interface Profile {
 }
 export const profile: Profile = {
   name: 'Vladimir Williams',
-  role: 'Frontend Developer',
+  role: 'Desarrollador de software',
   intro:
-    'Desarrollo páginas web y aplicaciones para negocios con React y TypeScript. Conoce mis proyectos y conversemos sobre lo que necesitas para el tuyo.',
+    'Desarrollo páginas web y aplicaciones a medida desde Puerto Ordaz, Ciudad Guayana. Trabajo 100% remoto para ayudarte a llevar tu negocio a internet y simplificar sus procesos.',
   about:
     'Me gusta fabricar experiencias digitales agradables, como también cuido que el código sea legible, navegable y mantenible.',
   avatarUrl: asset('/images/vladimir-williams-avatar.webp'),

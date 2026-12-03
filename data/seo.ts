@@ -2,13 +2,13 @@ export const siteUrl = 'https://vladimirwdev.com';
 
 export const seo = {
   es: {
-    title: 'Vladimir W Dev | Vladimir Williams · Desarrollo web',
+    title: 'Desarrollador de software en Puerto Ordaz | Vladimir W Dev',
     description:
-      'Desarrollo páginas web y aplicaciones para negocios con React y TypeScript. Conoce los proyectos de Vladimir Williams y conversemos sobre tu próxima web.',
+      'Vladimir Williams, desarrollador de software en Puerto Ordaz. Páginas web y aplicaciones a medida para negocios, con atención 100% remota. Conoce mis proyectos.',
   },
   en: {
-    title: 'Vladimir W Dev | Vladimir Williams · Web Developer',
+    title: 'Software Developer in Puerto Ordaz | Vladimir W Dev',
     description:
-      'Websites and applications for businesses, built with React and TypeScript. Explore Vladimir Williams’s projects and get in touch about your next website.',
+      'Vladimir Williams, a software developer based in Puerto Ordaz. Websites and custom web applications for businesses, with fully remote service. Explore my work.',
   },
 } as const;

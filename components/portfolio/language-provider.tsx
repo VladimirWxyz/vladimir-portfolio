@@ -91,7 +91,12 @@ export function useLanguage() {
 export function usePortfolio() {
   const { language, t } = useLanguage();
   return {
-    profile: { ...profile, intro: t(profile.intro), about: t(profile.about) },
+    profile: {
+      ...profile,
+      role: t(profile.role),
+      intro: t(profile.intro),
+      about: t(profile.about),
+    },
     projects: language === 'en' ? englishProjects : projects,
   };
 }
